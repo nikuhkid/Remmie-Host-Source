@@ -1,0 +1,10 @@
+{
+  "name": "remmie-private-updates",
+  "main": "worker.mjs",
+  "compatibility_date": "2026-12-02",
+  "compatibility_flags": ["fetch_redirect_error"],
+  "workers_dev": true,
+  "preview_urls": false,
+  "observability": {"enabled": false},
+  "vars": {"GITHUB_REPOSITORY": "nikuhkid/Remmie-Host"}
+}
